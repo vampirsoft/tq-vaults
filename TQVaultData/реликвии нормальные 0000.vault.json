@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 3,
+  "currentlySelectedSackNumber": 2,
   "sacks": [
     {
       "iconinfo": null,
@@ -12942,9 +12942,24 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 430474848,
+          "var2": 2035248,
           "pointX": 15,
           "pointY": 15
+        },
+        {
+          "stackSize": 1,
+          "seed": 28529,
+          "baseName": "Records\\Item\\Relics\\01_Act3_YenLoWangsBloodletting.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage to Demons_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1065353216,
+          "pointX": 9,
+          "pointY": 13
         }
       ]
     },
@@ -15002,7 +15017,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 653553088,
+          "var2": 2035248,
           "pointX": 1,
           "pointY": 7
         }
