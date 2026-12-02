@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 4,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -15050,6 +15050,21 @@
           "var2": 2035248,
           "pointX": 0,
           "pointY": 8
+        },
+        {
+          "stackSize": 1,
+          "seed": 28397,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_atlasendurance.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 741096576,
+          "pointX": 14,
+          "pointY": 8
         }
       ]
     },
@@ -16237,7 +16252,7 @@
           "var1": 1,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1092462231,
+          "var2": 2035248,
           "pointX": 16,
           "pointY": 2
         },
@@ -16252,7 +16267,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 1,
           "pointY": 4
         },
@@ -16267,7 +16282,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 9,
           "pointY": 5
         },
@@ -16282,7 +16297,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 976825872,
+          "var2": 2035248,
           "pointX": 13,
           "pointY": 3
         }

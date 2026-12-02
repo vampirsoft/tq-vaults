@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 1,
+  "currentlySelectedSackNumber": 0,
   "sacks": [
     {
       "iconinfo": null,
@@ -54,7 +54,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Axe\\MI_N_Formicid.dbr",
+          "baseName": "Records\\Item\\EquipmentWeapon\\Axe\\MI_N_TigermanChampion.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -63,13 +63,28 @@
           "relicName2": "",
           "relicBonus2": "",
           "var2": 2035248,
+          "pointX": 5,
+          "pointY": 0
+        },
+        {
+          "stackSize": 1,
+          "seed": -2,
+          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_Monkeyman.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "",
+          "var1": 0,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1484910656,
           "pointX": 11,
           "pointY": 0
         },
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_Serpentoid.dbr",
+          "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Axe\\MI_N_Formicid.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -84,7 +99,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_CoralGuardian.dbr",
+          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_Serpentoid.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -95,21 +110,6 @@
           "var2": 2035248,
           "pointX": 15,
           "pointY": 0
-        },
-        {
-          "stackSize": 1,
-          "seed": -2,
-          "baseName": "Records\\Item\\EquipmentWeapon\\Axe\\MI_N_TigermanChampion.dbr",
-          "prefixName": "",
-          "suffixName": "",
-          "relicName": "",
-          "relicBonus": "",
-          "var1": 0,
-          "relicName2": "",
-          "relicBonus2": "",
-          "var2": 2035248,
-          "pointX": 5,
-          "pointY": 0
         }
       ]
     },
@@ -119,7 +119,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_PotamoiWarrior.dbr",
+          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_CoralGuardian.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -128,13 +128,13 @@
           "relicName2": "",
           "relicBonus2": "",
           "var2": 2035248,
-          "pointX": 2,
+          "pointX": 0,
           "pointY": 0
         },
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_TritonWarrior.dbr",
+          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_PotamoiWarrior.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -149,7 +149,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Axe\\MI_N_Machae.dbr",
+          "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Axe\\MI_N_TritonWarrior.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -164,7 +164,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack2\\Item\\EquipmentWeapons\\Axe\\MI_N_Troll.dbr",
+          "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Axe\\MI_N_Machae.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -179,7 +179,7 @@
         {
           "stackSize": 1,
           "seed": -2,
-          "baseName": "Records\\XPack2\\Item\\EquipmentWeapons\\Axe\\MI_N_Dvergr.dbr",
+          "baseName": "Records\\XPack2\\Item\\EquipmentWeapons\\Axe\\MI_N_Troll.dbr",
           "prefixName": "",
           "suffixName": "",
           "relicName": "",
@@ -189,6 +189,21 @@
           "relicBonus2": "",
           "var2": 2035248,
           "pointX": 10,
+          "pointY": 0
+        },
+        {
+          "stackSize": 1,
+          "seed": -2,
+          "baseName": "Records\\XPack2\\Item\\EquipmentWeapons\\Axe\\MI_N_Dvergr.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "",
+          "var1": 0,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 2035248,
+          "pointX": 12,
           "pointY": 0
         }
       ]
