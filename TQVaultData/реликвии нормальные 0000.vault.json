@@ -12987,9 +12987,24 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 17,
           "pointY": 11
+        },
+        {
+          "stackSize": 1,
+          "seed": 24984,
+          "baseName": "Records\\Item\\Relics\\01_Act3_ShenNongsDarkMedicine.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\Bonuses\\Offensive_%Poison_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 901030040,
+          "pointX": 7,
+          "pointY": 13
         }
       ]
     },
@@ -15139,6 +15154,21 @@
           "relicBonus2": "",
           "var2": 2035248,
           "pointX": 11,
+          "pointY": 7
+        },
+        {
+          "stackSize": 1,
+          "seed": 26849,
+          "baseName": "Records\\XPack\\Item\\Relics\\01_Act4_IronWillOfAjax.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 362638568,
+          "pointX": 8,
           "pointY": 7
         }
       ]
