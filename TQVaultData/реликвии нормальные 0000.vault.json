@@ -15257,9 +15257,24 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1834512912,
+          "var2": 2035248,
           "pointX": 7,
           "pointY": 8
+        },
+        {
+          "stackSize": 1,
+          "seed": 26187,
+          "baseName": "Records\\XPack\\Item\\Relics\\01_Act4_CunningOfOddyseus.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Defensive_ResistCold_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1139339344,
+          "pointX": 2,
+          "pointY": 7
         }
       ]
     },
