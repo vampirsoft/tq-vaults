@@ -10167,9 +10167,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 865604792,
+          "var2": 2035248,
           "pointX": 5,
           "pointY": 6
+        },
+        {
+          "stackSize": 1,
+          "seed": 30067,
+          "baseName": "Records\\XPack\\Item\\Charms\\01_Act4_FurysHeartblood.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\item\\lootmagicalaffixes\\prefix\\default\\offensive_leechlife_03.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 764079240,
+          "pointX": 1,
+          "pointY": 4
         }
       ]
     },
