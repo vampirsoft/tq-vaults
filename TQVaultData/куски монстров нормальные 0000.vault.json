@@ -10152,9 +10152,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 666295152,
+          "var2": 2035248,
           "pointX": 3,
           "pointY": 7
+        },
+        {
+          "stackSize": 1,
+          "seed": 9572,
+          "baseName": "Records\\XPack\\Item\\Charms\\01_Act4_TorturedSoul.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\AnimalRelics\\Bonuses\\Defensive_LifeResist_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 865604792,
+          "pointX": 5,
+          "pointY": 6
         }
       ]
     },
