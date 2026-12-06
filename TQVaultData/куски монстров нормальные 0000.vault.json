@@ -10197,9 +10197,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 672372960,
+          "var2": 2035248,
           "pointX": 0,
           "pointY": 5
+        },
+        {
+          "stackSize": 1,
+          "seed": 18359,
+          "baseName": "Records\\XPack\\Item\\Charms\\01_Act4_ErebanCrystal.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\XPack\\Item\\LootMagicalAffixes\\Charms\\Bonuses\\Crystal_TotalDamage_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": -856402229,
+          "pointX": 17,
+          "pointY": 4
         }
       ]
     },
