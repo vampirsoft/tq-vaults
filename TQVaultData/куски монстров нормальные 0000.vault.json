@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -10212,9 +10212,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": -856402229,
+          "var2": 2035248,
           "pointX": 17,
           "pointY": 4
+        },
+        {
+          "stackSize": 1,
+          "seed": 13606,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_fungoidspores.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\Bonuses\\Offensive_%Poison_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1029347488,
+          "pointX": 11,
+          "pointY": 2
         }
       ]
     },
@@ -10658,21 +10673,6 @@
         },
         {
           "stackSize": 1,
-          "seed": 28023,
-          "baseName": "records\\item\\HCDungeon\\05_X4_GoldenScarab_N_Charm.dbr",
-          "prefixName": "",
-          "suffixName": "",
-          "relicName": "",
-          "relicBonus": "records\\XPack4\\Item\\LootMagicalAffixes\\Charms\\GoldenScarab_N_1.dbr",
-          "var1": 5,
-          "relicName2": "",
-          "relicBonus2": "",
-          "var2": 2035248,
-          "pointX": 17,
-          "pointY": 1
-        },
-        {
-          "stackSize": 1,
           "seed": 29390,
           "baseName": "records\\xpack2\\item\\charms\\01_act5_primalmagma.dbr",
           "prefixName": "",
@@ -10760,6 +10760,21 @@
           "var2": 2035248,
           "pointX": 14,
           "pointY": 2
+        },
+        {
+          "stackSize": 1,
+          "seed": 28023,
+          "baseName": "records\\item\\HCDungeon\\05_X4_GoldenScarab_N_Charm.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\XPack4\\Item\\LootMagicalAffixes\\Charms\\GoldenScarab_N_1.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1038871896,
+          "pointX": 17,
+          "pointY": 1
         }
       ]
     },
