@@ -8902,9 +8902,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 714547280,
+          "var2": 2035248,
           "pointX": 5,
           "pointY": 17
+        },
+        {
+          "stackSize": 1,
+          "seed": 27449,
+          "baseName": "Records\\Item\\AnimalRelics\\01_Act2_LupineClaw.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_SpeedAttack_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 772860872,
+          "pointX": 4,
+          "pointY": 18
         }
       ]
     },
@@ -10245,6 +10260,21 @@
           "var2": 2035248,
           "pointX": 11,
           "pointY": 2
+        },
+        {
+          "stackSize": 1,
+          "seed": 20539,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_fungoidspores.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\Bonuses\\Offensive_%Poison_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 820803584,
+          "pointX": 10,
+          "pointY": 3
         }
       ]
     },
@@ -10790,6 +10820,36 @@
           "var2": 2035248,
           "pointX": 17,
           "pointY": 1
+        },
+        {
+          "stackSize": 1,
+          "seed": 12743,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_coldessence.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_ReducedAttackSpeed_02.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 361687136,
+          "pointX": 6,
+          "pointY": 4
+        },
+        {
+          "stackSize": 1,
+          "seed": 23292,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_eitr.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\suffix\\default\\character_speedattack_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 798015624,
+          "pointX": 10,
+          "pointY": 2
         }
       ]
     },
