@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 1,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -8917,7 +8917,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 772860872,
+          "var2": 2035248,
           "pointX": 4,
           "pointY": 18
         }
@@ -10272,7 +10272,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 820803584,
+          "var2": 2035248,
           "pointX": 10,
           "pointY": 3
         }
@@ -10832,7 +10832,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 361687136,
+          "var2": 2035248,
           "pointX": 6,
           "pointY": 4
         },
@@ -10847,9 +10847,39 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 798015624,
+          "var2": 2035248,
           "pointX": 10,
           "pointY": 2
+        },
+        {
+          "stackSize": 1,
+          "seed": 6073,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_primalmagma.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage to Demons_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 920315112,
+          "pointX": 0,
+          "pointY": 3
+        },
+        {
+          "stackSize": 1,
+          "seed": 21761,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_primalmagma.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage to Demons_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1161037888,
+          "pointX": 1,
+          "pointY": 3
         }
       ]
     },
