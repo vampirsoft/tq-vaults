@@ -13077,7 +13077,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1083556616,
+          "var2": 2035248,
           "pointX": 15,
           "pointY": 16
         }
@@ -15377,7 +15377,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 16,
           "pointY": 9
         },
@@ -15392,8 +15392,23 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 787341424,
+          "var2": 2035248,
           "pointX": 13,
+          "pointY": 8
+        },
+        {
+          "stackSize": 1,
+          "seed": 3906,
+          "baseName": "Records\\XPack\\Item\\Relics\\01_Act4_IronWillOfAjax.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 816379624,
+          "pointX": 9,
           "pointY": 8
         }
       ]
