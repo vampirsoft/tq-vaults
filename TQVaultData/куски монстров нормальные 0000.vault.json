@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 1,
   "sacks": [
     {
       "iconinfo": null,
@@ -8905,6 +8905,21 @@
           "var2": 2035248,
           "pointX": 4,
           "pointY": 18
+        },
+        {
+          "stackSize": 1,
+          "seed": 27047,
+          "baseName": "Records\\Item\\AnimalRelics\\01_Act3_SaberClaw.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\Bonuses\\Offensive_%bleed_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 857492200,
+          "pointX": 8,
+          "pointY": 8
         }
       ]
     },
@@ -10272,7 +10287,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 436420720,
+          "var2": 2035248,
           "pointX": 4,
           "pointY": 7
         },
@@ -10287,9 +10302,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1158892792,
+          "var2": 2035248,
           "pointX": 12,
           "pointY": 5
+        },
+        {
+          "stackSize": 1,
+          "seed": 15763,
+          "baseName": "records\\xpack3\\items\\charms\\01_x3_insectwings.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\item\\lootmagicalaffixes\\prefix\\default\\offensive_leechlife_03.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 919599520,
+          "pointX": 7,
+          "pointY": 4
         }
       ]
     },

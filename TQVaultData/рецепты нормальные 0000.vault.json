@@ -4582,9 +4582,24 @@
           "var1": 0,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 408903176,
+          "var2": 2035248,
           "pointX": 2,
           "pointY": 16
+        },
+        {
+          "stackSize": 1,
+          "seed": 6466,
+          "baseName": "Records\\XPack\\Item\\Artifacts\\ArcaneFormulae\\N_LA_Leafsong_Formula.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "",
+          "var1": 0,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 806784376,
+          "pointX": 0,
+          "pointY": 18
         }
       ]
     },
