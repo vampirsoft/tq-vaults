@@ -10332,9 +10332,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 962730208,
+          "var2": 2035248,
           "pointX": 2,
           "pointY": 8
+        },
+        {
+          "stackSize": 1,
+          "seed": 24854,
+          "baseName": "records\\xpack3\\items\\charms\\01_x3_insectwings.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\item\\lootmagicalaffixes\\prefix\\default\\offensive_leechlife_03.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 857630560,
+          "pointX": 6,
+          "pointY": 5
         }
       ]
     },
