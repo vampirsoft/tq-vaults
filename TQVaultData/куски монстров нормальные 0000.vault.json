@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 1,
+  "currentlySelectedSackNumber": 2,
   "sacks": [
     {
       "iconinfo": null,
@@ -8917,7 +8917,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 857492200,
+          "var2": 2035248,
           "pointX": 8,
           "pointY": 8
         }
@@ -10317,9 +10317,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 919599520,
+          "var2": 2035248,
           "pointX": 7,
           "pointY": 4
+        },
+        {
+          "stackSize": 1,
+          "seed": 20111,
+          "baseName": "Records\\XPack\\Item\\Charms\\01_Act4_SpinyShell.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 962730208,
+          "pointX": 2,
+          "pointY": 8
         }
       ]
     },
