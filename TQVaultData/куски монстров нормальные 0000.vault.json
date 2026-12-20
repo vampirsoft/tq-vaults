@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 1,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -8902,7 +8902,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 813220104,
+          "var2": 2035248,
           "pointX": 5,
           "pointY": 17
         }
@@ -11000,6 +11000,21 @@
           "var2": 2035248,
           "pointX": 7,
           "pointY": 4
+        },
+        {
+          "stackSize": 1,
+          "seed": 23644,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_golemheart.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\suffix\\default\\character_speedattack_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 349586680,
+          "pointX": 9,
+          "pointY": 1
         }
       ]
     },
