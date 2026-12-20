@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -10362,7 +10362,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1076168872,
+          "var2": 2035248,
           "pointX": 11,
           "pointY": 3
         }
@@ -10970,6 +10970,21 @@
           "var2": 2035248,
           "pointX": 1,
           "pointY": 3
+        },
+        {
+          "stackSize": 1,
+          "seed": 6687,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_coldessence.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_ReducedAttackSpeed_02.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 590063672,
+          "pointX": 7,
+          "pointY": 4
         }
       ]
     },
