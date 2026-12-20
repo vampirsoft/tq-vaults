@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 1,
+  "currentlySelectedSackNumber": 2,
   "sacks": [
     {
       "iconinfo": null,
@@ -10350,6 +10350,21 @@
           "var2": 2035248,
           "pointX": 7,
           "pointY": 5
+        },
+        {
+          "stackSize": 1,
+          "seed": 17953,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_fungoidspores.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\Bonuses\\Offensive_%Poison_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1076168872,
+          "pointX": 11,
+          "pointY": 3
         }
       ]
     },
