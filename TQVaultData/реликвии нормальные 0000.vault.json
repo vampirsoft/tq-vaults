@@ -15707,8 +15707,23 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 426978504,
+          "var2": 2035248,
           "pointX": 14,
+          "pointY": 9
+        },
+        {
+          "stackSize": 1,
+          "seed": 17430,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_okeanos.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_ReducedAttackSpeed_02.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1115315896,
+          "pointX": 17,
           "pointY": 9
         }
       ]
