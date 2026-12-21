@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 3,
+  "currentlySelectedSackNumber": 1,
   "sacks": [
     {
       "iconinfo": null,
@@ -11027,7 +11027,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 991953040,
+          "var2": 2035248,
           "pointX": 0,
           "pointY": 4
         }
