@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -13227,7 +13227,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 405086352,
+          "var2": 2035248,
           "pointX": 16,
           "pointY": 14
         }
@@ -15827,9 +15827,24 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1097582848,
+          "var2": 2035248,
           "pointX": 14,
           "pointY": 10
+        },
+        {
+          "stackSize": 1,
+          "seed": 20296,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_poseidonstrident.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\AnimalRelics\\Bonuses\\Defensive_LifeResist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1065353216,
+          "pointX": 10,
+          "pointY": 9
         }
       ]
     },

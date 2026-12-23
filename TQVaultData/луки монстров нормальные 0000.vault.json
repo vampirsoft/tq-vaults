@@ -110,6 +110,21 @@
           "var2": 2035248,
           "pointX": 9,
           "pointY": 0
+        },
+        {
+          "stackSize": 1,
+          "seed": -2,
+          "baseName": "records\\xpack3\\items\\equipmentweapon\\bow\\mi_n_serpentoidvanguardmelee.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "",
+          "var1": 0,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 68022336,
+          "pointX": 6,
+          "pointY": 0
         }
       ]
     },
