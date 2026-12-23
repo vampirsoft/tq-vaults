@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -10407,9 +10407,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 740445448,
+          "var2": 2035248,
           "pointX": 7,
           "pointY": 6
+        },
+        {
+          "stackSize": 1,
+          "seed": 20009,
+          "baseName": "records\\xpack\\item\\charms\\01_act4_spinyshell.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 876178960,
+          "pointX": 2,
+          "pointY": 9
         }
       ]
     },
@@ -11060,6 +11075,21 @@
           "var2": 2035248,
           "pointX": 0,
           "pointY": 4
+        },
+        {
+          "stackSize": 1,
+          "seed": 27983,
+          "baseName": "records/xpack3/items/charms/01_x3_quest_artifice.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "",
+          "var1": 1,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 426780120,
+          "pointX": 15,
+          "pointY": 2
         }
       ]
     },
