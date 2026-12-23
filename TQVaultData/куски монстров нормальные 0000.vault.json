@@ -10437,7 +10437,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 436393048,
+          "var2": 2035248,
           "pointX": 13,
           "pointY": 5
         },
@@ -10452,9 +10452,24 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1467267240,
+          "var2": 2035248,
           "pointX": 5,
           "pointY": 7
+        },
+        {
+          "stackSize": 1,
+          "seed": 15302,
+          "baseName": "records\\xpack\\item\\charms\\01_act4_frozenchitin.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\AnimalRelics\\Bonuses\\Defensive_LifeResist_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 845226160,
+          "pointX": 14,
+          "pointY": 3
         }
       ]
     },
