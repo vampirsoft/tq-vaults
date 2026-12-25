@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 3,
+  "currentlySelectedSackNumber": 2,
   "sacks": [
     {
       "iconinfo": null,
@@ -13335,6 +13335,36 @@
           "var2": 2035248,
           "pointX": 9,
           "pointY": 14
+        },
+        {
+          "stackSize": 1,
+          "seed": 6402,
+          "baseName": "Records\\Item\\Relics\\01_Act3_LiNezhasGuile.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1065353216,
+          "pointX": 1,
+          "pointY": 14
+        },
+        {
+          "stackSize": 1,
+          "seed": 29790,
+          "baseName": "Records\\XPack\\Item\\Relics\\01_Act4_ChillOfTartarus.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_ReducedAttackSpeed_02.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1065353216,
+          "pointX": 17,
+          "pointY": 15
         }
       ]
     },
@@ -15992,7 +16022,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 499107064,
+          "var2": 2035248,
           "pointX": 0,
           "pointY": 10
         },
@@ -16007,7 +16037,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 600427776,
+          "var2": 2035248,
           "pointX": 8,
           "pointY": 9
         }
@@ -17574,6 +17604,21 @@
           "relicBonus2": "",
           "var2": 2035248,
           "pointX": 8,
+          "pointY": 7
+        },
+        {
+          "stackSize": 1,
+          "seed": 6476,
+          "baseName": "records\\xpack2\\item\\relics\\01_act5_eponashorses.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Relics\\BonusesGreece\\01\\01_HermesSandal_AttDA.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 419764384,
+          "pointX": 3,
           "pointY": 7
         }
       ]
