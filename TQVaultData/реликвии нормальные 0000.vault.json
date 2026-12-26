@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 2,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -13377,7 +13377,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 406926528,
+          "var2": 2035248,
           "pointX": 15,
           "pointY": 18
         }
@@ -16055,6 +16055,36 @@
           "var2": 2035248,
           "pointX": 8,
           "pointY": 9
+        },
+        {
+          "stackSize": 1,
+          "seed": 25287,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_okeanos.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_ReducedAttackSpeed_02.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1065353216,
+          "pointX": 16,
+          "pointY": 11
+        },
+        {
+          "stackSize": 1,
+          "seed": 4457,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_atlasendurance.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\animalrelics\\bonuses\\defensive_bleedresist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1265857696,
+          "pointX": 15,
+          "pointY": 10
         }
       ]
     },
