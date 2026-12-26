@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 30512,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Spear\\C02_Spear02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_VeteransWeapon_01.dbr",
           "suffixName": "",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17972,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Spear\\MI_N_IchthianMelee.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamagePoison_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 16057,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Spear\\MI_N_IchthianMelee.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageBonus_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28144,
+          "seed": -2,
           "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Spear\\M_N_Monkeyman.dbr",
           "prefixName": "",
           "suffixName": "records\\xpack3\\items\\lootmagicalaffixes\\suffix\\default\\rare_extrarelic_01.dbr",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 23764,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Spear\\C10_Spear02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryC_01.dbr",
           "suffixName": "",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 985,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Spear\\C03_Spear02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryD_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_02.dbr",

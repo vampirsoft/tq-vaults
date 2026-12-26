@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 25517,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C03_Frost03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_ElementalDmg_01.dbr",
           "suffixName": "",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9831,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Fire03.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 13378,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C02_Lightning02.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Lightning_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30640,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Fire01.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Fire_01.dbr",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30029,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Frost03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageFire_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18551,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Lightning03.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAttack%Dodge_01.dbr",
@@ -98,7 +98,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 25795,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C02_Frost03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageCold_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeIntelligence_01.dbr",
@@ -113,7 +113,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 6862,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Staff\\C02_Lightning03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeLife_04.dbr",
@@ -128,7 +128,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 27546,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C12_Frost02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLightning_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -143,7 +143,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17425,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C05_Frost01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_01.dbr",
           "suffixName": "",
@@ -158,7 +158,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 26823,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Frost02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryH_01.dbr",
           "suffixName": "",
@@ -173,7 +173,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 7223,
+          "seed": -2,
           "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Staff\\M_N_Serpentoid_Fire.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLightning_03.dbr",
           "suffixName": "records\\xpack3\\items\\lootmagicalaffixes\\suffix\\default\\rare_extrarelic_01.dbr",
@@ -188,7 +188,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12661,
+          "seed": -2,
           "baseName": "Records\\XPack3\\Items\\EquipmentWeapon\\Staff\\M_N_Serpentoid_Frost.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_LeechMana_01.dbr",
           "suffixName": "records\\xpack3\\items\\lootmagicalaffixes\\suffix\\default\\rare_extrarelic_01.dbr",
@@ -203,7 +203,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18890,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Frost03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryG_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_CooldownReduction_01.dbr",
@@ -218,7 +218,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12287,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C03_Fire01.dbr",
           "prefixName": "records\\xpack\\item\\lootmagicalaffixes\\prefix\\default\\character_skillmasterydream_01.dbr",
           "suffixName": "",
@@ -233,7 +233,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12772,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Lightning02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryE_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Lightning_01.dbr",
@@ -248,7 +248,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 25367,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C13_Frost01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryG_02.dbr",
           "suffixName": "",
@@ -263,7 +263,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 16613,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C16_Lightning03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryH_02.dbr",
           "suffixName": "",
@@ -278,7 +278,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2765,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C07_Lightning03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeDexterity_02.dbr",
@@ -293,7 +293,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 16970,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C04_Frost02.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_02.dbr",
@@ -308,7 +308,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 26193,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Staff\\C12_Frost03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -323,7 +323,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 4049,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Staff\\C03_Lightning02.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_04.dbr",
           "suffixName": "",
@@ -338,7 +338,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 20151,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Staff\\C02_Fire03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLightning_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -353,7 +353,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 20151,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentWeapons\\Staff\\C02_Fire03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLightning_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",

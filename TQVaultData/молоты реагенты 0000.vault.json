@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 9825,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Club\\C09_Club03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryA_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_02.dbr",

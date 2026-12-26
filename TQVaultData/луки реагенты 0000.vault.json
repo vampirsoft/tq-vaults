@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 18715,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C04_Bow03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryC_01.dbr",
           "suffixName": "",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 22268,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C04_Bow03.dbr",
           "prefixName": "records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_OA%CurrentLife_02_BOW.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_02.dbr",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 528,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C04_Bow02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamagePierce_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 1207,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C04_Bow02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamagePoison_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage_01.dbr",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17684,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C03_Bow03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryC_01.dbr",
           "suffixName": "",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 4811,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Bow\\C16_Bow03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryC_02.dbr",
           "suffixName": "",

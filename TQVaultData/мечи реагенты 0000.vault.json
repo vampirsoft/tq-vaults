@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 24558,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\C05_Sword03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLife_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_+%Damage_02.dbr",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 24322,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\C05_Sword03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_VeteransWeapon_01.dbr",
           "suffixName": "",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 10434,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\MI_N_TigermanMelee.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%DamageStun_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9078,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\C11_Sword01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamagePierce_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 419,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\C05_Sword03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Offensive_DamageLife_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Offensive_Damage%LifeLeech_01.dbr",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 24755,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentWeapon\\Sword\\C05_Sword01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryD_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeDexterity_01.dbr",

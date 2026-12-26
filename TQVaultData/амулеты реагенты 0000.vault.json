@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 24270,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet04.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 16920,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C05_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Dreadful_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5468,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C05_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SpellBound_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 22229,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet04.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_01.dbr",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 15064,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_HonorGuards_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeLife_03.dbr",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28670,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet03.dbr",
           "prefixName": "",
           "suffixName": "records\\xpack3\\items\\lootmagicalaffixes\\suffix\\default\\rare_extrarelic_01.dbr",
@@ -98,7 +98,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 19826,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Dreadful_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AbilityOffensive_03.dbr",
@@ -113,7 +113,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9327,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_01.dbr",
           "suffixName": "",
@@ -128,7 +128,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 14607,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C01_Amulet04.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_%LifeDmgManaBurn_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeLife_03.dbr",
@@ -143,7 +143,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 27099,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C01_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SpellBound_01.dbr",
           "suffixName": "",
@@ -158,7 +158,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12012,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AbilityDefensive_02.dbr",
@@ -173,7 +173,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 10501,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_01.dbr",
           "suffixName": "",
@@ -188,7 +188,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17249,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C05_Amulet04.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -203,7 +203,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 1133,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_ElementalDmg_01.dbr",
           "suffixName": "",
@@ -218,7 +218,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18727,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_LifeDmg_01.dbr",
           "suffixName": "",
@@ -233,7 +233,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5088,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_01.dbr",
           "suffixName": "",
@@ -248,7 +248,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31652,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C03_Amulet03.dbr",
           "prefixName": "",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\PetBonus_HealthArmor_01.dbr",
@@ -263,7 +263,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2964,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_02.dbr",
           "suffixName": "",
@@ -278,7 +278,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5914,
+          "seed": -2,
           "baseName": "Records\\XPack2\\Item\\equipmentArmor\\Amulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_PhysicalDmg_03.dbr",
           "suffixName": "",
@@ -293,7 +293,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 32308,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_LifeDmg_03.dbr",
           "suffixName": "",
@@ -308,7 +308,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 10000,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C08_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_ElementalDmg_03.dbr",
           "suffixName": "",
@@ -323,7 +323,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 8320,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_01.dbr",
           "suffixName": "",
@@ -338,7 +338,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 11234,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C03_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryH_01.dbr",
           "suffixName": "",
@@ -353,7 +353,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28448,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryD_01.dbr",
           "suffixName": "",
@@ -368,7 +368,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12362,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C03_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryC_01.dbr",
           "suffixName": "",
@@ -383,7 +383,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9445,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryDream_01.dbr",
           "suffixName": "",
@@ -398,7 +398,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 1479,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C01_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryA_01.dbr",
           "suffixName": "",
@@ -413,7 +413,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 1216,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryH_02.dbr",
           "suffixName": "",
@@ -428,7 +428,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 7590,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C09_Amulet05.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_ElementalDmg_04.dbr",
           "suffixName": "",
@@ -443,7 +443,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 27396,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_LifeDmg_04.dbr",
           "suffixName": "",
@@ -458,7 +458,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 10982,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_02.dbr",
           "suffixName": "",
@@ -473,7 +473,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5659,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C04_Amulet05.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -488,7 +488,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 24733,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C09_Amulet03.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -503,7 +503,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29656,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C11_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryD_02.dbr",
           "suffixName": "",
@@ -518,7 +518,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9990,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C12_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "",
@@ -533,7 +533,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2871,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C12_Amulet01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Dreadful_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AbilityOffensive_05.dbr",
@@ -548,7 +548,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31025,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C12_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryF_02.dbr",
           "suffixName": "",
@@ -563,7 +563,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31517,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C03_Amulet05.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\PetBonus_LifeDmg_05.dbr",
           "suffixName": "",
@@ -578,7 +578,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18228,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_01.dbr",
           "suffixName": "",
@@ -593,7 +593,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18228,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_01.dbr",
           "suffixName": "",
@@ -608,7 +608,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 19094,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -623,7 +623,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 19094,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -638,7 +638,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 19094,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_PetBonus_%SpeedHealth_01.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -653,7 +653,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30167,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C07_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -668,7 +668,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28851,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -683,7 +683,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28151,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -698,7 +698,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28151,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -713,7 +713,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28851,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -728,7 +728,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2016,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -743,7 +743,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 8961,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -758,7 +758,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 8961,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -773,7 +773,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30979,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -788,7 +788,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 4302,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -803,7 +803,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30979,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -818,7 +818,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 4302,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -833,7 +833,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30979,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -848,7 +848,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2016,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -863,7 +863,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2016,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -878,7 +878,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 8961,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -893,7 +893,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 4302,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -908,7 +908,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18228,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_01.dbr",
           "suffixName": "",
@@ -923,7 +923,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 13409,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Defensive_ResistPoison_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -938,7 +938,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18434,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -953,7 +953,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31732,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "",
@@ -968,7 +968,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28151,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -983,7 +983,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30167,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C07_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -998,7 +998,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 30167,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C07_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_02.dbr",
@@ -1013,7 +1013,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31514,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -1028,7 +1028,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29770,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeDexterity_04.dbr",
@@ -1043,7 +1043,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31032,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_03.dbr",
@@ -1058,7 +1058,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 14033,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C08_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -1073,7 +1073,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 14033,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C08_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -1088,7 +1088,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31032,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_03.dbr",
@@ -1103,7 +1103,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5101,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -1118,7 +1118,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18434,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -1133,7 +1133,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5101,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -1148,7 +1148,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29187,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1163,7 +1163,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9195,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1178,7 +1178,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28851,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SkillAll_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -1193,7 +1193,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31732,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "",
@@ -1208,7 +1208,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 15113,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -1223,7 +1223,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31514,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",
@@ -1238,7 +1238,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29770,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeDexterity_04.dbr",
@@ -1253,7 +1253,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 22208,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SpellBound_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1268,7 +1268,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29187,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1283,7 +1283,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 15113,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -1298,7 +1298,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 22208,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SpellBound_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1313,7 +1313,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 7931,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -1328,7 +1328,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 7931,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -1343,7 +1343,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 7931,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -1358,7 +1358,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 21351,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_CastSpeed%ElementalDmg_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1373,7 +1373,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9195,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1388,7 +1388,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2957,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1403,7 +1403,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 13409,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Defensive_ResistPoison_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -1418,7 +1418,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 22208,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_SpellBound_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1433,7 +1433,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 18434,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C06_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeEnergy_03.dbr",
@@ -1448,7 +1448,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 21351,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_CastSpeed%ElementalDmg_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1463,7 +1463,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2957,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1478,7 +1478,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31732,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "",
@@ -1493,7 +1493,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 14033,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C08_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_02.dbr",
@@ -1508,7 +1508,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29770,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentAmulet\\C10_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeDexterity_04.dbr",
@@ -1523,7 +1523,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 21351,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet01.dbr",
           "prefixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_CastSpeed%ElementalDmg_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1538,7 +1538,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 13409,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Defensive_ResistPoison_02.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_01.dbr",
@@ -1553,7 +1553,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5101,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\XPack\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_PetBonus_%totalDmg%DmgToLife_01.dbr",
@@ -1568,7 +1568,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 2957,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1583,7 +1583,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 15113,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_SpeedAll_03.dbr",
@@ -1598,7 +1598,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31032,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C02_Amulet03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeStrength_03.dbr",
@@ -1613,7 +1613,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 9195,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet04.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_Prismatic_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1628,7 +1628,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 29187,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet05.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_04.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_%Int%Energy_03.dbr",
@@ -1643,7 +1643,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31514,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Amulet\\C06_Amulet02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_03.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Guile_01.dbr",

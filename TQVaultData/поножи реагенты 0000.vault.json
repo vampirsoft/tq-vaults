@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 14663,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C03_GreavesMage01.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Glade_LegArmor_01.dbr",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 12295,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C02_GreavesMage02.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_IntMana_01.dbr",
           "suffixName": "",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17941,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C01_GreavesMage03.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_RegenLife_01.dbr",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 24529,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C04_Greaves03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_01.dbr",
           "suffixName": "",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 28855,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C02_GreavesMage02.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Glade_LegArmor_01.dbr",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 17806,
+          "seed": -2,
           "baseName": "Records\\XPack\\Item\\EquipmentArmor\\Greaves\\C01_GreavesMage03.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Pegasus_01.dbr",
@@ -98,7 +98,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 27687,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentGreaves\\C01_GreavesMage02.dbr",
           "prefixName": "",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Rare_Pegasus_01.dbr",

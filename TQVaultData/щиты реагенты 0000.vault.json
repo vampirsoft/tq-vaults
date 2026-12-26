@@ -8,7 +8,7 @@
       "items": [
         {
           "stackSize": 1,
-          "seed": 11214,
+          "seed": -2,
           "baseName": "records\\item\\equipmentshield\\default\\shieldlargeroundwood01c_01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_01.dbr",
           "suffixName": "",
@@ -23,7 +23,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 5555,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentShield\\C02_Shield01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_01.dbr",
           "suffixName": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_AttributeLife_01.dbr",
@@ -38,7 +38,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 25669,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentShield\\C02_Shield01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Rare_StrLife_02.dbr",
           "suffixName": "",
@@ -53,7 +53,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 873,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentShield\\C02_Shield03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_01.dbr",
           "suffixName": "",
@@ -68,7 +68,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 31877,
+          "seed": -2,
           "baseName": "records\\item\\equipmentshield\\default\\shieldlargeroundwood02b_01.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_02.dbr",
           "suffixName": "",
@@ -83,7 +83,7 @@
         },
         {
           "stackSize": 1,
-          "seed": 25805,
+          "seed": -2,
           "baseName": "Records\\Item\\EquipmentShield\\C09_Shield03.dbr",
           "prefixName": "Records\\Item\\LootMagicalAffixes\\Prefix\\Default\\Character_SkillMasteryB_02.dbr",
           "suffixName": "",
