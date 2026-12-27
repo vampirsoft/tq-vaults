@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 0,
+  "currentlySelectedSackNumber": 3,
   "sacks": [
     {
       "iconinfo": null,
@@ -10545,6 +10545,36 @@
           "var2": 2035248,
           "pointX": 3,
           "pointY": 9
+        },
+        {
+          "stackSize": 1,
+          "seed": 6004,
+          "baseName": "records\\xpack\\item\\charms\\01_act4_torturedsoul.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\AnimalRelics\\Bonuses\\Defensive_LifeResist_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 894813888,
+          "pointX": 4,
+          "pointY": 8
+        },
+        {
+          "stackSize": 1,
+          "seed": 22210,
+          "baseName": "records\\xpack3\\items\\charms\\01_x3_insectwings.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\item\\lootmagicalaffixes\\prefix\\default\\offensive_leechlife_03.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 863390824,
+          "pointX": 6,
+          "pointY": 7
         }
       ]
     },
@@ -11225,6 +11255,21 @@
           "var2": 2035248,
           "pointX": 14,
           "pointY": 3
+        },
+        {
+          "stackSize": 1,
+          "seed": 23227,
+          "baseName": "records\\xpack2\\item\\charms\\01_act5_eitr.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "records\\item\\lootmagicalaffixes\\suffix\\default\\character_speedattack_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 996519320,
+          "pointX": 11,
+          "pointY": 2
         }
       ]
     },
