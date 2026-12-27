@@ -4697,8 +4697,23 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1295614128,
+          "var2": 2035248,
           "pointX": 6,
+          "pointY": 15
+        },
+        {
+          "stackSize": 1,
+          "seed": 3077,
+          "baseName": "Records\\Item\\AnimalRelics\\01_Act1_BatFang.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_SpeedAttack_01.dbr",
+          "var1": 5,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 967230352,
+          "pointX": 7,
           "pointY": 15
         }
       ]
