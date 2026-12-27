@@ -1,7 +1,7 @@
 ﻿{
   "disabledtooltip": [],
   "currentlyFocusedSackNumber": 0,
-  "currentlySelectedSackNumber": 0,
+  "currentlySelectedSackNumber": 1,
   "sacks": [
     {
       "iconinfo": null,
@@ -4712,7 +4712,7 @@
           "var1": 5,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 967230352,
+          "var2": 2035248,
           "pointX": 7,
           "pointY": 15
         }
@@ -6838,21 +6838,6 @@
         },
         {
           "stackSize": 1,
-          "seed": 4659,
-          "baseName": "Records\\Item\\AnimalRelics\\01_Act2_LupineClaw.dbr",
-          "prefixName": "",
-          "suffixName": "",
-          "relicName": "",
-          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_SpeedAttack_01.dbr",
-          "var1": 5,
-          "relicName2": "",
-          "relicBonus2": "",
-          "var2": 2035248,
-          "pointX": 4,
-          "pointY": 17
-        },
-        {
-          "stackSize": 1,
           "seed": 28801,
           "baseName": "Records\\Item\\AnimalRelics\\01_Act2_VileIchor.dbr",
           "prefixName": "",
@@ -8935,21 +8920,6 @@
           "var2": 2035248,
           "pointX": 8,
           "pointY": 8
-        },
-        {
-          "stackSize": 1,
-          "seed": 6553,
-          "baseName": "Records\\Item\\AnimalRelics\\01_Act2_LupineClaw.dbr",
-          "prefixName": "",
-          "suffixName": "",
-          "relicName": "",
-          "relicBonus": "Records\\Item\\LootMagicalAffixes\\Suffix\\Default\\Character_SpeedAttack_01.dbr",
-          "var1": 5,
-          "relicName2": "",
-          "relicBonus2": "",
-          "var2": 2035248,
-          "pointX": 5,
-          "pointY": 17
         }
       ]
     },
