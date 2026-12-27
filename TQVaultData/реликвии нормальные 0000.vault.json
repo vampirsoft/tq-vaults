@@ -16127,8 +16127,23 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 9,
+          "pointY": 9
+        },
+        {
+          "stackSize": 1,
+          "seed": 17287,
+          "baseName": "records\\xpack3\\items\\relics\\01_x3_poseidonstrident.dbr",
+          "prefixName": "",
+          "suffixName": "",
+          "relicName": "",
+          "relicBonus": "Records\\Item\\LootMagicalAffixes\\AnimalRelics\\Bonuses\\Defensive_LifeResist_01.dbr",
+          "var1": 3,
+          "relicName2": "",
+          "relicBonus2": "",
+          "var2": 1027618840,
+          "pointX": 11,
           "pointY": 9
         }
       ]
@@ -17752,7 +17767,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 439300176,
+          "var2": 2035248,
           "pointX": 14,
           "pointY": 7
         },
@@ -17767,7 +17782,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 813771312,
+          "var2": 2035248,
           "pointX": 7,
           "pointY": 3
         },
@@ -17782,7 +17797,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 4,
           "pointY": 8
         },
@@ -17797,7 +17812,7 @@
           "var1": 3,
           "relicName2": "",
           "relicBonus2": "",
-          "var2": 1065353216,
+          "var2": 2035248,
           "pointX": 11,
           "pointY": 4
         }
